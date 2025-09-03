@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Company", "parent": "-" },
+  { "id": 2, "name": "IT Dept", "parent": "Company" },
+  { "id": 3, "name": "HR Dept", "parent": "Company" },
+  { "id": 4, "name": "Security Team", "parent": "IT Dept" },
+  { "id": 5, "name": "Recruiting", "parent": "HR Dept" }
+]

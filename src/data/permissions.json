@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "read_users", "description": "Read users list" },
+  { "id": 2, "name": "write_users", "description": "Create and edit users" },
+  { "id": 3, "name": "read_roles", "description": "Read roles list" },
+  { "id": 4, "name": "write_roles", "description": "Create and edit roles" },
+  { "id": 5, "name": "read_permissions", "description": "Read permissions list" }
+]

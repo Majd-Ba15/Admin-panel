@@ -1,0 +1,9 @@
+[
+  { "id": 1, "name": "Amir Baddour", "email": "amir1@gmail.com", "role": "Admin" },
+  { "id": 2, "name": "Lana Haddad", "email": "lana23@gmail.com", "role": "Manager" },
+  { "id": 3, "name": "Omar Kassar", "email": "omar@gmail.com", "role": "Editor" },
+  { "id": 4, "name": "Jad Rahme", "email": "jad@gmail.com", "role": "Viewer" },
+  { "id": 5, "name": "Maya Abbas", "email": "maya34@gmail.com", "role": "Editor" },
+  { "id": 6, "name": "Sara Nassar", "email": "sara12@gmail.com", "role": "Viewer" },
+  { "id": 7, "name": "Ziad Sayegh", "email": "ziad1234@gmail.com", "role": "Manager" }
+]

@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "Admin",   "permissions": ["read_users","write_users","read_roles","write_roles","read_permissions"] },
+  { "id": 2, "name": "Manager", "permissions": ["read_users","read_roles","read_permissions"] },
+  { "id": 3, "name": "Editor",  "permissions": ["read_users","read_permissions"] },
+  { "id": 4, "name": "Viewer",  "permissions": ["read_users"] }
+]
